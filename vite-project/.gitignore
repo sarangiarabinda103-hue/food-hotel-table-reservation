@@ -24,3 +24,18 @@ dist-ssr
 *.sw?
 
 node_modules/
+**/node_modules/
+dist/
+dist-ssr/
+*.local
+*.log
+*.log.*
+*.tsbuildinfo
+.vscode/
+.idea/
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
